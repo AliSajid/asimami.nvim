@@ -28,10 +28,10 @@ This document consolidates all keybindings defined in your custom Neovim configu
 ## Window / Split Navigation
 | Mode | Key | Description |
 |------|-----|-------------|
-| n | `<C-h>` | Focus left window | `<C-w><C-h>` |
-| n | `<C-l>` | Focus right window | `<C-w><C-l>` |
-| n | `<C-j>` | Focus lower window | `<C-w><C-j>` |
-| n | `<C-k>` | Focus upper window | `<C-w><C-k>` |
+| n | `<C-h>` | Focus left window, or the WezTerm pane beyond it | `smart-splits.move_cursor_left` |
+| n | `<C-l>` | Focus right window, or the WezTerm pane beyond it | `smart-splits.move_cursor_right` |
+| n | `<C-j>` | Focus lower window, or the WezTerm pane beyond it | `smart-splits.move_cursor_down` |
+| n | `<C-k>` | Focus upper window, or the WezTerm pane beyond it | `smart-splits.move_cursor_up` |
 
 ---
 

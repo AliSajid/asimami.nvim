@@ -33,6 +33,8 @@ return {
         ['<CR>'] = cmp.mapping.confirm { select = true },
         ['<Tab>'] = cmp.mapping.select_next_item(),
         ['<S-Tab>'] = cmp.mapping.select_prev_item(),
+        -- Open completion with <C-n> (from the insert preset). WezTerm uses
+        -- Ctrl-Space as its leader, so <C-Space> only works in other terminals.
         ['<C-Space>'] = cmp.mapping.complete {},
         ['<C-l>'] = cmp.mapping(function()
           if luasnip.expand_or_locally_jumpable() then

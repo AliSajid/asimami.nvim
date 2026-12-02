@@ -254,6 +254,10 @@
       "rev": "2a7c48d602dcb3fb39978c5ad8f1890cb4e95940",
       "src": "https://github.com/Grazfather/sexp.nvim"
     },
+    "smart-splits.nvim": {
+      "rev": "65dc5bf60b3154c36689778db7678e8c8f954098",
+      "src": "https://github.com/mrjones2014/smart-splits.nvim"
+    },
     "telescope-fzf-native.nvim": {
       "rev": "b25b749b9db64d375d782094e2b9dce53ad53a40",
       "src": "https://github.com/nvim-telescope/telescope-fzf-native.nvim"
