@@ -15,7 +15,7 @@ return {
           return
         end
         if vim.b[args.buf].autoimport == true then
-          local ok, utils = pcall(require, 'custom.utils')
+          local ok, utils = pcall(require, 'asimami.utils')
           if ok and utils.organizeImports then
             utils.organizeImports(args.buf)
           end
@@ -45,7 +45,7 @@ return {
       formatters_by_ft = {
         lua = { 'stylua' },
         clojure = { 'cljfmt' },
-        python = { 'isort', 'black' },
+        python = { 'isort', 'blackd-client' },
         javascript = { 'prettierd' },
         typescript = { 'prettierd' },
         sql = { 'sleek', 'injected' },
